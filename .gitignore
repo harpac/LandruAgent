@@ -1,0 +1,6 @@
+# Sensitive credentials
+client_secret_*.json
+token.pkl
+latest_emails.json
+__pycache__/
+*.pyc
